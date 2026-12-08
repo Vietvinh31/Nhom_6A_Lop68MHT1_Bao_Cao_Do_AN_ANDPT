@@ -1,0 +1,13 @@
+{
+  "verifiedAt": "2026-12-05",
+  "tablesCompared": 33,
+  "allTableHashesMatch": true,
+  "activeStorage": ".runtime/postgres",
+  "nodeRuntime": ".tools/node/node.exe",
+  "legacyCopyPreserved": true,
+  "localRuntimeRestartVerified": true,
+  "allFourHttpServicesHealthy": true,
+  "gracefulDatabaseStopVerified": true,
+  "noProjectListenersAfterStop": true,
+  "noAliasAfterStop": true
+}

@@ -1,0 +1,13 @@
+node_modules/
+.next/
+dist/
+.env
+.env.*.local
+.runtime/
+.tools/
+test-results/
+playwright-report/
+*.tsbuildinfo
+coverage/
+__pycache__/
+.venv/

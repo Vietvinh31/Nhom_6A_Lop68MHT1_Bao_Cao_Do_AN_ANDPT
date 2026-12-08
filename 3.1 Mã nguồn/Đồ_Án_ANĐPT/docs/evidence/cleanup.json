@@ -1,0 +1,136 @@
+{
+  "executedAt": "2026-12-06T03:43:49.5751003Z",
+  "removed": [
+    {
+      "path": ".runtime/tmp",
+      "files": 1367,
+      "bytes": 9088876
+    },
+    {
+      "path": ".runtime/npm-cache",
+      "files": 1499,
+      "bytes": 315387863
+    },
+    {
+      "path": ".runtime/audit-fix-plan.json",
+      "files": 1,
+      "bytes": 14729
+    },
+    {
+      "path": ".runtime/dependency-drift.json",
+      "files": 1,
+      "bytes": 354
+    },
+    {
+      "path": ".runtime/format.log",
+      "files": 1,
+      "bytes": 2118
+    },
+    {
+      "path": ".runtime/format-final.log",
+      "files": 1,
+      "bytes": 2690
+    },
+    {
+      "path": ".runtime/format-locale.log",
+      "files": 1,
+      "bytes": 710
+    },
+    {
+      "path": ".runtime/update-layout.cjs",
+      "files": 1,
+      "bytes": 6357
+    },
+    {
+      "path": ".runtime/ui-strings.json",
+      "files": 1,
+      "bytes": 15035
+    },
+    {
+      "path": ".runtime/reproduce-upload.ts",
+      "files": 1,
+      "bytes": 2121
+    },
+    {
+      "path": ".runtime/storage-info.ts",
+      "files": 1,
+      "bytes": 656
+    },
+    {
+      "path": ".runtime/verify-final-demo.ts",
+      "files": 1,
+      "bytes": 1761
+    },
+    {
+      "path": ".runtime/upload-reproduction.json",
+      "files": 1,
+      "bytes": 280
+    },
+    {
+      "path": ".runtime/dev-pids.json",
+      "files": 1,
+      "bytes": 29
+    },
+    {
+      "path": ".runtime/npm-audit.json",
+      "files": 1,
+      "bytes": 15743
+    },
+    {
+      "path": ".runtime/npm-audit-final.json",
+      "files": 1,
+      "bytes": 367
+    },
+    {
+      "path": "apps/user-web/.next/cache",
+      "files": 54,
+      "bytes": 190511461
+    },
+    {
+      "path": "apps/admin-web/.next/cache",
+      "files": 50,
+      "bytes": 171182286
+    },
+    {
+      "path": "apps/user-web/tsconfig.tsbuildinfo",
+      "files": 1,
+      "bytes": 167441
+    },
+    {
+      "path": "apps/admin-web/tsconfig.tsbuildinfo",
+      "files": 1,
+      "bytes": 168241
+    },
+    {
+      "path": "dist/scripts/db-constraints.js",
+      "files": 1,
+      "bytes": 458
+    },
+    {
+      "path": "dist/scripts/reencrypt-demo.js",
+      "files": 1,
+      "bytes": 1118
+    },
+    {
+      "path": "docs/evidence/cinema-desktop.png",
+      "files": 1,
+      "bytes": 2206637
+    },
+    {
+      "path": "docs/evidence/cinema-mobile.png",
+      "files": 1,
+      "bytes": 813387
+    }
+  ],
+  "totalBytes": 689590718,
+  "preserved": [
+    ".env",
+    ".runtime/postgres",
+    ".runtime/storage",
+    ".runtime/demo",
+    ".runtime/DEMO_ACCESS.md",
+    "docs/ORIGINAL_README.md",
+    "node_modules",
+    ".tools"
+  ]
+}

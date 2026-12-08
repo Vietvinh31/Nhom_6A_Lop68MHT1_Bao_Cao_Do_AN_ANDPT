@@ -1,0 +1,34 @@
+{
+  "executedAt": "2026-12-07T15:55:15.064Z",
+  "fileBytes": 16877224,
+  "tests": [
+    {
+      "name": "Streaming upload rejects anonymous credentials and wrong CSRF",
+      "passed": true
+    },
+    {
+      "name": "A USER token renamed to the admin cookie cannot upload",
+      "passed": true
+    },
+    {
+      "name": "Revoked password-only ADMIN cannot use the streaming upload route",
+      "passed": true
+    },
+    {
+      "name": "Oversize Content-Length is rejected before reading hundreds of MB",
+      "passed": true
+    },
+    {
+      "name": "Invalid video signature returns JSON and creates no asset",
+      "passed": true
+    },
+    {
+      "name": "16 MB multipart reaches API intact through the Admin Next route",
+      "passed": true
+    },
+    {
+      "name": "Large upload still enters the encryption pipeline",
+      "passed": true
+    }
+  ]
+}

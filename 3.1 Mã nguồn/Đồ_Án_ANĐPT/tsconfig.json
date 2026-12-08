@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "resolveJsonModule": true
+  },
+  "include": [
+    "apps/api/**/*.ts",
+    "apps/video-worker/**/*.ts",
+    "packages/database/**/*.ts",
+    "packages/config/**/*.ts",
+    "scripts/**/*.ts",
+    "tests/integration.ts",
+    "tests/advanced-security.ts",
+    "tests/assessment-security.ts",
+    "tests/demo-usability.ts",
+    "tests/upload-streaming.ts"
+  ],
+  "exclude": ["node_modules"]
+}

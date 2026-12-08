@@ -1,0 +1,11 @@
+{
+  "executedAt": "2026-12-06T03:28:07.2342258Z",
+  "versions": {
+    "cross-spawn": "7.1.2",
+    "glob": "14.0.6",
+    "babel-plugin-istanbul": "8.0.2",
+    "@typescript-eslint/typescript-estree/node_modules/minimatch": "11.0.10",
+    "jsqr": "1.4.0"
+  },
+  "lockfileMatch": true
+}

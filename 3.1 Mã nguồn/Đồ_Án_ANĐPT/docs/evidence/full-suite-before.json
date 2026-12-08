@@ -1,0 +1,51 @@
+{
+  "startedAt": "2026-12-05T14:29:29.186Z",
+  "results": [
+    {
+      "name": "migration",
+      "passed": true,
+      "seconds": 5
+    },
+    {
+      "name": "integration",
+      "passed": true,
+      "seconds": 6
+    },
+    {
+      "name": "advanced-security",
+      "passed": true,
+      "seconds": 95
+    },
+    {
+      "name": "assessment-security",
+      "passed": true,
+      "seconds": 3
+    },
+    {
+      "name": "demo-usability",
+      "passed": true,
+      "seconds": 5
+    },
+    {
+      "name": "upload-streaming",
+      "passed": true,
+      "seconds": 18
+    },
+    {
+      "name": "drm-proof",
+      "passed": true,
+      "seconds": 2
+    },
+    {
+      "name": "normalize-evidence",
+      "passed": true,
+      "seconds": 1
+    },
+    {
+      "name": "browser",
+      "passed": false,
+      "seconds": 367
+    }
+  ],
+  "passed": false
+}

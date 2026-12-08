@@ -1,0 +1,156 @@
+{
+  "title": "ComNgon · integration",
+  "tool": "Integration",
+  "scope": "COMNGON_LOCAL",
+  "executedAt": "2026-12-07T15:54:43.698Z",
+  "results": [
+    {
+      "key": "integration:7f51a49e982b46120d2e16ac",
+      "title": "Security Center endpoints default deny USER and anonymous",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:13bcc52b067fdb4da9a80fa9",
+      "title": "Role escalation requires enrolled MFA; cannot change own role",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:f1a1d2f759c4f746f46e3bb0",
+      "title": "Device metadata excludes tokens, secrets and passwords",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:ee774785af56ce8d01af808a",
+      "title": "Runtime concurrency policy rejects excess streams",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:036b49e7d269425eaeb53c3f",
+      "title": "Media anti-hotlink rejects cross-site fetch metadata",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:5c1be7a840dba98539dd0b8d",
+      "title": "Admin revoking a login session also denies its active playback",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:02273163fb2b189dae117430",
+      "title": "User cannot revoke a device owned by another account",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:3f73011534f4cd0d89903896",
+      "title": "Admin device revoke invalidates matching authentication session",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:fb2ef583c2afeed97bd7287b",
+      "title": "Assessment import redacts secrets and prevents exact duplicate reports",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:b2ab7afd1900314d42c795f8",
+      "title": "Assessment rejects foreign scope and future execution time",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:56684e8779e250ccda49afdf",
+      "title": "MFA enrollment verifies password and requires valid OTP",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:d5c8766176e54a5781b45252",
+      "title": "MFA-enabled USER cannot bypass pending MFA to access media/catalog",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:193770d4d18a9487cdbe60c3",
+      "title": "Enrolled account can be promoted and demoted; sessions revoked",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:979df97821a47555af11a961",
+      "title": "Demo fingerprint job embeds code before CENC and measures compression/resize/crop",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:fb6880b0c9ae1b7bc7348bb7",
+      "title": "Recipient playback uses variant KID and rejects original asset KID",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:277fe912d686b70eaeb6e508",
+      "title": "Other recipients cannot access a personalized fingerprint license",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:98d7d9749ea8496a1fba9fb6",
+      "title": "Tracing upload extracts recipient code and records non-conclusive match",
+      "module": "UPLOAD",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:56576c0c05ec9a0a972dcab8",
+      "title": "Unmarked evidence does not accuse an arbitrary recipient",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:4878f4211c7586341cfd023d",
+      "title": "Watermark owner lab records PSNR SSIM and all robustness trials",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:301dc16ed848b6911f6a1880",
+      "title": "Content Tracing never exposes variant keys or source paths",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:cad5054495143ceee5516a7e",
+      "title": "Fingerprint revocation invalidates active variant playback",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    }
+  ],
+  "vulnerabilities": []
+}

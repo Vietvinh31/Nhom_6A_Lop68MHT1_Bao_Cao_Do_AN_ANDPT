@@ -1,0 +1,289 @@
+{
+  "title": "ComNgon · integration",
+  "tool": "Integration",
+  "scope": "COMNGON_LOCAL",
+  "executedAt": "2026-11-28T08:59:46.253Z",
+  "results": [
+    {
+      "key": "integration:01403d2bae112ae960643fa8",
+      "title": "Admin password alone cannot bypass MFA",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:ec47c8f75fb67b2436819b18",
+      "title": "Popular catalog paginates actual playback counts",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:464f180bc98f69ff3a6d0f9f",
+      "title": "Dashboard access segments count distinct users",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:c1f58d291e6f54c576cb4305",
+      "title": "Registration cannot select ADMIN role",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:25c25f5cc93caa0e1a009612",
+      "title": "Unauthenticated playback denied",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:c661e910d970b55153edbb65",
+      "title": "User cannot call Admin API",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:29c469877d5b64b70678c36a",
+      "title": "User cannot upload through Admin API",
+      "module": "UPLOAD",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:695a0c636cd2150d24a2ca7a",
+      "title": "Playback denied without entitlement",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:8692f3e05e183525cbbb2911",
+      "title": "CSRF token required for mutation",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:5d20ce314d548b9831c13613",
+      "title": "Untrusted Origin rejected",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:41a6eee15f8fe73d431ecb6e",
+      "title": "Request created and duplicate prevented",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:28772a1fdd1fceeaabbf469a",
+      "title": "Admin approval grants whole-movie entitlement",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:33536bf9428ed6f2e8ca3d08",
+      "title": "Approved request cannot be reviewed twice",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:8a55ba2bf81a4b0e0ee7422f",
+      "title": "Authorized playback session and watermark created",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:234045a41f9bff14d953d2b1",
+      "title": "Whole-series entitlement covers a second episode with its own KID",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:d0f3e1b89663b14c94293ea6",
+      "title": "Inactive playback cannot resume through media, license or heartbeat",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:953b16c24d928c6cac980fda",
+      "title": "Manifest denied without media token",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:9abcb676b88dea1aa1a84e70",
+      "title": "Manifest contains CENC, no raw key",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:e7bdb80b248c7bcf17485e96",
+      "title": "Media token bound to user session (IDOR)",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:e4feccfb4f72e47fb8189b28",
+      "title": "Encrypted segment protected and range response supported",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:24f1ee7815e3fce23a227978",
+      "title": "Expired signed media token denied",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:34fe70d4a3ae8a9931701f4c",
+      "title": "License denied without ownership of playback session",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:a21a4abeedba28c6df1fd47e",
+      "title": "License rejects KID from another movie",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:dd4d7374afb9e2f9f4bfdd7f",
+      "title": "License rejects mixed authorized and unauthorized KIDs",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:b3118f43cbb8df82a9b3ad86",
+      "title": "Authorized ClearKey JWK returned without cache",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:5f5a6ab27c956498855e572b",
+      "title": "History persisted by authorized heartbeat",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:342915ddf88e854424cd25f6",
+      "title": "Watermark resolves to the correct account",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:72c9996510bd9628d7afea26",
+      "title": "Revocation denies new playback, license, media and refresh",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:f1c8a9b09db09b0a3596a1e0",
+      "title": "Expired entitlement denied",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:1652d113407532f5c45fe8b0",
+      "title": "One-use activation code is race-safe across two users",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:c1fd504fb9fbfa7eb06b7623",
+      "title": "Same user cannot replay a multi-use activation code",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:f798a3fede7045173f163e7c",
+      "title": "Expired activation code denied",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:0c7cfebee5ca9780f47d69bf",
+      "title": "Recipient-scoped code cannot be used by another account",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:25c2d52aed28fe3531d5521e",
+      "title": "Disabled code denied; no raw code exposed by list endpoint",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:518069918499f69257e32520",
+      "title": "Favorites and notifications persisted",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:a22c2bd58e12a7809a319c85",
+      "title": "Blocked account loses active sessions",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:3d34a5b8920cd87e4ef84916",
+      "title": "Unpublished video denied even with entitlement",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:c08ef00ce9d21ef6babddb72",
+      "title": "Raw DRM keys excluded from administration metadata",
+      "module": "DRM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:90b50a9ece6d997a868e6839",
+      "title": "Private source files have no public endpoint",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:d108b458523169b549907542",
+      "title": "Logout invalidates the authentication session",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    }
+  ],
+  "vulnerabilities": []
+}

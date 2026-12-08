@@ -1,0 +1,12 @@
+{
+  "episodeId": "1b48f9ce-3655-497e-8a7f-551bc517265d",
+  "movieTitle": "Bí mật dưới biển",
+  "episodeTitle": "Bản demo — 12 giây",
+  "executedAt": "2026-12-07T15:57:43.718Z",
+  "cipher": "AES-128 CENC",
+  "scope": "Một khung hình từ segment 480p đang lưu trên máy chủ",
+  "noKeyRejected": true,
+  "wrongKeyRejected": true,
+  "correctKeyDecoded": true,
+  "passed": true
+}

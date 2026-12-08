@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "mode": "CLEAR",
+  "noStoredKey": true,
+  "noContentProtection": true,
+  "actualPlayback": true,
+  "noLicenseRequest": true,
+  "noMediaKeys": true,
+  "revocationEnforced": true
+}

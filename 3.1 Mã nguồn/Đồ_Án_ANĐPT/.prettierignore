@@ -1,0 +1,15 @@
+node_modules
+.next
+**/.next
+.tools
+.runtime
+dist
+test-results
+playwright-report
+package-lock.json
+docs/ORIGINAL_README.md
+docs/REQUIREMENTS.md
+docs/ADVANCED_REQUIREMENTS.md
+docs/evidence
+docs/licenses
+apps/*/public/fonts

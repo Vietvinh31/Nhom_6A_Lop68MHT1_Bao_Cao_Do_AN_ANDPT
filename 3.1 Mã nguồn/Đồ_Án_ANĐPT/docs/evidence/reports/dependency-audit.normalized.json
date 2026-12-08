@@ -1,0 +1,16 @@
+{
+  "title": "ComNgon · audit",
+  "tool": "Dependency Audit",
+  "scope": "COMNGON_LOCAL",
+  "executedAt": "2026-11-27T07:57:51.276Z",
+  "results": [
+    {
+      "key": "dependency:production",
+      "title": "Production dependency audit",
+      "module": "DEPENDENCY",
+      "status": "PASS",
+      "evidence": "{\"info\":0,\"low\":0,\"moderate\":0,\"high\":0,\"critical\":0,\"total\":0}"
+    }
+  ],
+  "vulnerabilities": []
+}

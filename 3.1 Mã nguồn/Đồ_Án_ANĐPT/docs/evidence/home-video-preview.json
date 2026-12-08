@@ -1,0 +1,16 @@
+{
+  "executedAt": "2026-12-07T15:58:31.512Z",
+  "movieId": "d2588b0d-7d01-4210-9dec-0e063f61eb5c",
+  "assetId": "b38385b1-c604-414d-a402-d9b8207be56e",
+  "previewDuration": 8,
+  "sourceDuration": 12,
+  "results": [
+    "Source SHA-256 unchanged; preview <=8s, no audio; JPG derivatives and metadata persist after database reconnection",
+    "Draft preview and unverified publication denied",
+    "Latest non-featured upload leads the homepage automatically after verified publication; public DTO contains no private paths",
+    "Public route serves only fixed teaser files; range requests work; source substitution, unknown files and anonymous full playback denied",
+    "Real muted autoplay, pause/resume and offscreen pause work on desktop/mobile",
+    "Reduced motion defers the download until a gesture; failed media keeps the image fallback",
+    "Unverified/failed/unpublished/deleted assets are denied on each media request; unpublishing removes the home banner"
+  ]
+}

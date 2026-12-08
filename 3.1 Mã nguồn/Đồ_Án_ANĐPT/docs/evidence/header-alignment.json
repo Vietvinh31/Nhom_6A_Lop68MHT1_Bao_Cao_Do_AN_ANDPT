@@ -1,0 +1,1262 @@
+[
+  {
+    "lang": "vi",
+    "width": 360,
+    "overflow": false,
+    "items": [
+      {
+        "name": "icon-button mobile-toggle",
+        "x": 12,
+        "y": 19.5,
+        "width": 34,
+        "height": 38,
+        "right": 46
+      },
+      {
+        "name": "top-logo",
+        "x": 47,
+        "y": 18.59375,
+        "width": 125.0625,
+        "height": 39.796875,
+        "right": 172.0625
+      },
+      {
+        "name": "search-box",
+        "x": 12,
+        "y": 69.5,
+        "width": 234.421875,
+        "height": 40,
+        "right": 246.421875
+      },
+      {
+        "name": "icon-button language",
+        "x": 277.703125,
+        "y": 71.5,
+        "width": 44,
+        "height": 36,
+        "right": 321.703125
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 177.421875,
+        "y": 20.5,
+        "width": 32,
+        "height": 36,
+        "right": 209.421875
+      },
+      {
+        "name": "notification-menu",
+        "x": 214.421875,
+        "y": 20.5,
+        "width": 32,
+        "height": 36,
+        "right": 246.421875
+      },
+      {
+        "name": "btn primary small",
+        "x": 251.421875,
+        "y": 20.40625,
+        "width": 96.578125,
+        "height": 36.1875,
+        "right": 348
+      }
+    ]
+  },
+  {
+    "lang": "vi",
+    "width": 390,
+    "overflow": false,
+    "items": [
+      {
+        "name": "icon-button mobile-toggle",
+        "x": 18,
+        "y": 19.5,
+        "width": 34,
+        "height": 38,
+        "right": 52
+      },
+      {
+        "name": "top-logo",
+        "x": 53,
+        "y": 18.59375,
+        "width": 125.0625,
+        "height": 39.796875,
+        "right": 178.0625
+      },
+      {
+        "name": "search-box",
+        "x": 18,
+        "y": 69.5,
+        "width": 252.421875,
+        "height": 40,
+        "right": 270.421875
+      },
+      {
+        "name": "icon-button language",
+        "x": 301.703125,
+        "y": 71.5,
+        "width": 44,
+        "height": 36,
+        "right": 345.703125
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 201.421875,
+        "y": 20.5,
+        "width": 32,
+        "height": 36,
+        "right": 233.421875
+      },
+      {
+        "name": "notification-menu",
+        "x": 238.421875,
+        "y": 20.5,
+        "width": 32,
+        "height": 36,
+        "right": 270.421875
+      },
+      {
+        "name": "btn primary small",
+        "x": 275.421875,
+        "y": 20.40625,
+        "width": 96.578125,
+        "height": 36.1875,
+        "right": 372
+      }
+    ]
+  },
+  {
+    "lang": "vi",
+    "width": 768,
+    "overflow": false,
+    "items": [
+      {
+        "name": "icon-button mobile-toggle",
+        "x": 24,
+        "y": 17.5,
+        "width": 36,
+        "height": 36,
+        "right": 60
+      },
+      {
+        "name": "top-logo",
+        "x": 68,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 219
+      },
+      {
+        "name": "search-box",
+        "x": 229,
+        "y": 14.5,
+        "width": 242.421875,
+        "height": 42,
+        "right": 471.421875
+      },
+      {
+        "name": "icon-button language",
+        "x": 481.421875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 537.421875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 547.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 587.421875
+      },
+      {
+        "name": "notification-menu",
+        "x": 597.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 637.421875
+      },
+      {
+        "name": "btn primary small",
+        "x": 647.421875,
+        "y": 15.5,
+        "width": 96.578125,
+        "height": 40,
+        "right": 744
+      }
+    ]
+  },
+  {
+    "lang": "vi",
+    "width": 1024,
+    "overflow": false,
+    "items": [
+      {
+        "name": "icon-button mobile-toggle",
+        "x": 24,
+        "y": 17.5,
+        "width": 36,
+        "height": 36,
+        "right": 60
+      },
+      {
+        "name": "top-logo",
+        "x": 68,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 219
+      },
+      {
+        "name": "search-box",
+        "x": 229,
+        "y": 14.5,
+        "width": 498.421875,
+        "height": 42,
+        "right": 727.421875
+      },
+      {
+        "name": "icon-button language",
+        "x": 737.421875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 793.421875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 803.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 843.421875
+      },
+      {
+        "name": "notification-menu",
+        "x": 853.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 893.421875
+      },
+      {
+        "name": "btn primary small",
+        "x": 903.421875,
+        "y": 15.5,
+        "width": 96.578125,
+        "height": 40,
+        "right": 1000
+      }
+    ]
+  },
+  {
+    "lang": "vi",
+    "width": 1101,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 24,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 175
+      },
+      {
+        "name": "cinema-nav",
+        "x": 185,
+        "y": 0,
+        "width": 380.828125,
+        "height": 71,
+        "right": 565.828125
+      },
+      {
+        "name": "search-box",
+        "x": 575.828125,
+        "y": 14.5,
+        "width": 228.59375,
+        "height": 42,
+        "right": 804.421875
+      },
+      {
+        "name": "icon-button language",
+        "x": 814.421875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 870.421875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 880.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 920.421875
+      },
+      {
+        "name": "notification-menu",
+        "x": 930.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 970.421875
+      },
+      {
+        "name": "btn primary small",
+        "x": 980.421875,
+        "y": 15.5,
+        "width": 96.578125,
+        "height": 40,
+        "right": 1077
+      }
+    ]
+  },
+  {
+    "lang": "vi",
+    "width": 1200,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 24,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 175
+      },
+      {
+        "name": "cinema-nav",
+        "x": 185,
+        "y": 0,
+        "width": 380.828125,
+        "height": 71,
+        "right": 565.828125
+      },
+      {
+        "name": "search-box",
+        "x": 575.828125,
+        "y": 14.5,
+        "width": 327.59375,
+        "height": 42,
+        "right": 903.421875
+      },
+      {
+        "name": "icon-button language",
+        "x": 913.421875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 969.421875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 979.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1019.421875
+      },
+      {
+        "name": "notification-menu",
+        "x": 1029.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1069.421875
+      },
+      {
+        "name": "btn primary small",
+        "x": 1079.421875,
+        "y": 15.5,
+        "width": 96.578125,
+        "height": 40,
+        "right": 1176
+      }
+    ]
+  },
+  {
+    "lang": "vi",
+    "width": 1300,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 24,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 175
+      },
+      {
+        "name": "cinema-nav",
+        "x": 188.796875,
+        "y": 0,
+        "width": 380.828125,
+        "height": 71,
+        "right": 569.625
+      },
+      {
+        "name": "search-box",
+        "x": 583.421875,
+        "y": 14.5,
+        "width": 420,
+        "height": 42,
+        "right": 1003.421875
+      },
+      {
+        "name": "icon-button language",
+        "x": 1013.421875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 1069.421875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 1079.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1119.421875
+      },
+      {
+        "name": "notification-menu",
+        "x": 1129.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1169.421875
+      },
+      {
+        "name": "btn primary small",
+        "x": 1179.421875,
+        "y": 15.5,
+        "width": 96.578125,
+        "height": 40,
+        "right": 1276
+      }
+    ]
+  },
+  {
+    "lang": "vi",
+    "width": 1512,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 48.375,
+        "y": 9.09375,
+        "width": 165.921875,
+        "height": 52.796875,
+        "right": 214.296875
+      },
+      {
+        "name": "cinema-nav",
+        "x": 247.796875,
+        "y": 0,
+        "width": 463.234375,
+        "height": 71,
+        "right": 711.03125
+      },
+      {
+        "name": "search-box",
+        "x": 744.546875,
+        "y": 14.5,
+        "width": 420,
+        "height": 42,
+        "right": 1164.546875
+      },
+      {
+        "name": "icon-button language",
+        "x": 1181.171875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 1237.171875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 1253.796875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1293.796875
+      },
+      {
+        "name": "notification-menu",
+        "x": 1310.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1350.421875
+      },
+      {
+        "name": "btn primary small",
+        "x": 1367.046875,
+        "y": 15.5,
+        "width": 96.578125,
+        "height": 40,
+        "right": 1463.625
+      }
+    ]
+  },
+  {
+    "lang": "vi",
+    "width": 1878,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 60.09375,
+        "y": 9.09375,
+        "width": 165.921875,
+        "height": 52.796875,
+        "right": 226.015625
+      },
+      {
+        "name": "cinema-nav",
+        "x": 419.671875,
+        "y": 0,
+        "width": 471.984375,
+        "height": 71,
+        "right": 891.65625
+      },
+      {
+        "name": "search-box",
+        "x": 1085.328125,
+        "y": 14.5,
+        "width": 420,
+        "height": 42,
+        "right": 1505.328125
+      },
+      {
+        "name": "icon-button language",
+        "x": 1525.328125,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 1581.328125
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 1601.328125,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1641.328125
+      },
+      {
+        "name": "notification-menu",
+        "x": 1661.328125,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1701.328125
+      },
+      {
+        "name": "btn primary small",
+        "x": 1721.328125,
+        "y": 15.5,
+        "width": 96.578125,
+        "height": 40,
+        "right": 1817.90625
+      }
+    ]
+  },
+  {
+    "lang": "vi",
+    "width": 2560,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 380,
+        "y": 9.09375,
+        "width": 165.921875,
+        "height": 52.796875,
+        "right": 545.921875
+      },
+      {
+        "name": "cinema-nav",
+        "x": 760.671875,
+        "y": 0,
+        "width": 471.984375,
+        "height": 71,
+        "right": 1232.65625
+      },
+      {
+        "name": "search-box",
+        "x": 1447.421875,
+        "y": 14.5,
+        "width": 420,
+        "height": 42,
+        "right": 1867.421875
+      },
+      {
+        "name": "icon-button language",
+        "x": 1887.421875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 1943.421875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 1963.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 2003.421875
+      },
+      {
+        "name": "notification-menu",
+        "x": 2023.421875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 2063.421875
+      },
+      {
+        "name": "btn primary small",
+        "x": 2083.421875,
+        "y": 15.5,
+        "width": 96.578125,
+        "height": 40,
+        "right": 2180
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 360,
+    "overflow": false,
+    "items": [
+      {
+        "name": "icon-button mobile-toggle",
+        "x": 12,
+        "y": 19.5,
+        "width": 34,
+        "height": 38,
+        "right": 46
+      },
+      {
+        "name": "top-logo",
+        "x": 47,
+        "y": 18.59375,
+        "width": 125.0625,
+        "height": 39.796875,
+        "right": 172.0625
+      },
+      {
+        "name": "search-box",
+        "x": 12,
+        "y": 69.5,
+        "width": 262.21875,
+        "height": 40,
+        "right": 274.21875
+      },
+      {
+        "name": "icon-button language",
+        "x": 291.609375,
+        "y": 71.5,
+        "width": 44,
+        "height": 36,
+        "right": 335.609375
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 205.21875,
+        "y": 20.5,
+        "width": 32,
+        "height": 36,
+        "right": 237.21875
+      },
+      {
+        "name": "notification-menu",
+        "x": 242.21875,
+        "y": 20.5,
+        "width": 32,
+        "height": 36,
+        "right": 274.21875
+      },
+      {
+        "name": "btn primary small",
+        "x": 279.21875,
+        "y": 20.40625,
+        "width": 68.78125,
+        "height": 36.1875,
+        "right": 348
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "overflow": false,
+    "items": [
+      {
+        "name": "icon-button mobile-toggle",
+        "x": 18,
+        "y": 19.5,
+        "width": 34,
+        "height": 38,
+        "right": 52
+      },
+      {
+        "name": "top-logo",
+        "x": 53,
+        "y": 18.59375,
+        "width": 125.0625,
+        "height": 39.796875,
+        "right": 178.0625
+      },
+      {
+        "name": "search-box",
+        "x": 18,
+        "y": 69.5,
+        "width": 280.21875,
+        "height": 40,
+        "right": 298.21875
+      },
+      {
+        "name": "icon-button language",
+        "x": 315.609375,
+        "y": 71.5,
+        "width": 44,
+        "height": 36,
+        "right": 359.609375
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 229.21875,
+        "y": 20.5,
+        "width": 32,
+        "height": 36,
+        "right": 261.21875
+      },
+      {
+        "name": "notification-menu",
+        "x": 266.21875,
+        "y": 20.5,
+        "width": 32,
+        "height": 36,
+        "right": 298.21875
+      },
+      {
+        "name": "btn primary small",
+        "x": 303.21875,
+        "y": 20.40625,
+        "width": 68.78125,
+        "height": 36.1875,
+        "right": 372
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 768,
+    "overflow": false,
+    "items": [
+      {
+        "name": "icon-button mobile-toggle",
+        "x": 24,
+        "y": 17.5,
+        "width": 36,
+        "height": 36,
+        "right": 60
+      },
+      {
+        "name": "top-logo",
+        "x": 68,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 219
+      },
+      {
+        "name": "search-box",
+        "x": 229,
+        "y": 14.5,
+        "width": 270.21875,
+        "height": 42,
+        "right": 499.21875
+      },
+      {
+        "name": "icon-button language",
+        "x": 509.21875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 565.21875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 575.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 615.21875
+      },
+      {
+        "name": "notification-menu",
+        "x": 625.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 665.21875
+      },
+      {
+        "name": "btn primary small",
+        "x": 675.21875,
+        "y": 15.5,
+        "width": 68.78125,
+        "height": 40,
+        "right": 744
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 1024,
+    "overflow": false,
+    "items": [
+      {
+        "name": "icon-button mobile-toggle",
+        "x": 24,
+        "y": 17.5,
+        "width": 36,
+        "height": 36,
+        "right": 60
+      },
+      {
+        "name": "top-logo",
+        "x": 68,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 219
+      },
+      {
+        "name": "search-box",
+        "x": 229,
+        "y": 14.5,
+        "width": 526.21875,
+        "height": 42,
+        "right": 755.21875
+      },
+      {
+        "name": "icon-button language",
+        "x": 765.21875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 821.21875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 831.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 871.21875
+      },
+      {
+        "name": "notification-menu",
+        "x": 881.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 921.21875
+      },
+      {
+        "name": "btn primary small",
+        "x": 931.21875,
+        "y": 15.5,
+        "width": 68.78125,
+        "height": 40,
+        "right": 1000
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 1101,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 24,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 175
+      },
+      {
+        "name": "cinema-nav",
+        "x": 185,
+        "y": 0,
+        "width": 271.078125,
+        "height": 71,
+        "right": 456.078125
+      },
+      {
+        "name": "search-box",
+        "x": 466.078125,
+        "y": 14.5,
+        "width": 366.140625,
+        "height": 42,
+        "right": 832.21875
+      },
+      {
+        "name": "icon-button language",
+        "x": 842.21875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 898.21875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 908.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 948.21875
+      },
+      {
+        "name": "notification-menu",
+        "x": 958.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 998.21875
+      },
+      {
+        "name": "btn primary small",
+        "x": 1008.21875,
+        "y": 15.5,
+        "width": 68.78125,
+        "height": 40,
+        "right": 1077
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 1200,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 24,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 175
+      },
+      {
+        "name": "cinema-nav",
+        "x": 207.5625,
+        "y": 0,
+        "width": 271.078125,
+        "height": 71,
+        "right": 478.640625
+      },
+      {
+        "name": "search-box",
+        "x": 511.21875,
+        "y": 14.5,
+        "width": 420,
+        "height": 42,
+        "right": 931.21875
+      },
+      {
+        "name": "icon-button language",
+        "x": 941.21875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 997.21875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 1007.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1047.21875
+      },
+      {
+        "name": "notification-menu",
+        "x": 1057.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1097.21875
+      },
+      {
+        "name": "btn primary small",
+        "x": 1107.21875,
+        "y": 15.5,
+        "width": 68.78125,
+        "height": 40,
+        "right": 1176
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 1300,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 24,
+        "y": 9.09375,
+        "width": 151,
+        "height": 52.796875,
+        "right": 175
+      },
+      {
+        "name": "cinema-nav",
+        "x": 257.5625,
+        "y": 0,
+        "width": 271.078125,
+        "height": 71,
+        "right": 528.640625
+      },
+      {
+        "name": "search-box",
+        "x": 611.21875,
+        "y": 14.5,
+        "width": 420,
+        "height": 42,
+        "right": 1031.21875
+      },
+      {
+        "name": "icon-button language",
+        "x": 1041.21875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 1097.21875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 1107.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1147.21875
+      },
+      {
+        "name": "notification-menu",
+        "x": 1157.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1197.21875
+      },
+      {
+        "name": "btn primary small",
+        "x": 1207.21875,
+        "y": 15.5,
+        "width": 68.78125,
+        "height": 40,
+        "right": 1276
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 1512,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 48.375,
+        "y": 9.09375,
+        "width": 165.921875,
+        "height": 52.796875,
+        "right": 214.296875
+      },
+      {
+        "name": "cinema-nav",
+        "x": 320.796875,
+        "y": 0,
+        "width": 345.03125,
+        "height": 71,
+        "right": 665.828125
+      },
+      {
+        "name": "search-box",
+        "x": 772.34375,
+        "y": 14.5,
+        "width": 420,
+        "height": 42,
+        "right": 1192.34375
+      },
+      {
+        "name": "icon-button language",
+        "x": 1208.96875,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 1264.96875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 1281.59375,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1321.59375
+      },
+      {
+        "name": "notification-menu",
+        "x": 1338.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1378.21875
+      },
+      {
+        "name": "btn primary small",
+        "x": 1394.84375,
+        "y": 15.5,
+        "width": 68.78125,
+        "height": 40,
+        "right": 1463.625
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 1878,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 60.09375,
+        "y": 9.09375,
+        "width": 165.921875,
+        "height": 52.796875,
+        "right": 226.015625
+      },
+      {
+        "name": "cinema-nav",
+        "x": 492.671875,
+        "y": 0,
+        "width": 353.78125,
+        "height": 71,
+        "right": 846.453125
+      },
+      {
+        "name": "search-box",
+        "x": 1113.125,
+        "y": 14.5,
+        "width": 420,
+        "height": 42,
+        "right": 1533.125
+      },
+      {
+        "name": "icon-button language",
+        "x": 1553.125,
+        "y": 15.5,
+        "width": 56,
+        "height": 40,
+        "right": 1609.125
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 1629.125,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1669.125
+      },
+      {
+        "name": "notification-menu",
+        "x": 1689.125,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 1729.125
+      },
+      {
+        "name": "btn primary small",
+        "x": 1749.125,
+        "y": 15.5,
+        "width": 68.78125,
+        "height": 40,
+        "right": 1817.90625
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "width": 2560,
+    "overflow": false,
+    "items": [
+      {
+        "name": "top-logo",
+        "x": 380,
+        "y": 9.09375,
+        "width": 165.921875,
+        "height": 52.796875,
+        "right": 545.921875
+      },
+      {
+        "name": "cinema-nav",
+        "x": 833.671875,
+        "y": 0,
+        "width": 353.78125,
+        "height": 71,
+        "right": 1187.453125
+      },
+      {
+        "name": "search-box",
+        "x": 1475.21875,
+        "y": 14.5,
+        "width": 420,
+        "height": 42,
+        "right": 1895.21875
+      },
+      {
+        "name": "icon-button language",
+        "x": 1915.21875,
+        "y": 14.5,
+        "width": 56,
+        "height": 40,
+        "right": 1971.21875
+      },
+      {
+        "name": "icon-button theme-toggle",
+        "x": 1991.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 2031.21875
+      },
+      {
+        "name": "notification-menu",
+        "x": 2051.21875,
+        "y": 15.5,
+        "width": 40,
+        "height": 40,
+        "right": 2091.21875
+      },
+      {
+        "name": "btn primary small",
+        "x": 2111.21875,
+        "y": 15.5,
+        "width": 68.78125,
+        "height": 40,
+        "right": 2180
+      }
+    ]
+  }
+]

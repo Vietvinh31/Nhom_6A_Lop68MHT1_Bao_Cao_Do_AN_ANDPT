@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "width": 1366,
+      "height": 768,
+      "heroWidth": 1366,
+      "heroHeight": 706.546875,
+      "left": 0,
+      "right": 1366,
+      "titleBelowHeader": true,
+      "buttonsInsideHero": true,
+      "overflow": false
+    },
+    {
+      "width": 1850,
+      "height": 932,
+      "heroWidth": 1850,
+      "heroHeight": 857.4375,
+      "left": 0,
+      "right": 1850,
+      "titleBelowHeader": true,
+      "buttonsInsideHero": true,
+      "overflow": false
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "heroWidth": 2560,
+      "heroHeight": 1324.796875,
+      "left": 0,
+      "right": 2560,
+      "titleBelowHeader": true,
+      "buttonsInsideHero": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "heroWidth": 390,
+      "heroHeight": 776.46875,
+      "left": 0,
+      "right": 390,
+      "titleBelowHeader": true,
+      "buttonsInsideHero": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "heroWidth": 360,
+      "heroHeight": 718,
+      "left": 0,
+      "right": 360,
+      "titleBelowHeader": true,
+      "buttonsInsideHero": true,
+      "overflow": false
+    }
+  ],
+  "passed": true
+}

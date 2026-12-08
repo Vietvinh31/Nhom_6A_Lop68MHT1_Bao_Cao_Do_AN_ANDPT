@@ -1,0 +1,29 @@
+{
+  "executedAt": "2026-12-07T15:54:55.980Z",
+  "results": [
+    {
+      "name": "Isolated viewer can log in without depending on owner credentials or entitlements",
+      "passed": true
+    },
+    {
+      "name": "Public registration still rejects six-character passwords",
+      "passed": true
+    },
+    {
+      "name": "Admin with pending or enrolled Authenticator logs in without OTP",
+      "passed": true
+    },
+    {
+      "name": "Three new single-episode movies are locked and playback is denied",
+      "passed": true
+    },
+    {
+      "name": "DRM proof runs no-key, wrong-key, correct-key checks without disclosing keys",
+      "passed": true
+    },
+    {
+      "name": "Wrong-film code does not consume a redemption; correct scope can redeem it",
+      "passed": true
+    }
+  ]
+}

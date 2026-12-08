@@ -1,0 +1,30 @@
+{
+  "title": "ComNgon · jest",
+  "tool": "Jest",
+  "scope": "COMNGON_LOCAL",
+  "executedAt": "2026-11-27T14:38:02.700Z",
+  "results": [
+    {
+      "key": "jest:8dddef951574f9343d98d84f",
+      "title": "AES-GCM seals with unique nonce, round-trips and rejects modification",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Jest assertion result: passed"
+    },
+    {
+      "key": "jest:dca82ce405d23ab223ac88a1",
+      "title": "media authorization binds signature, session and expiry",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Jest assertion result: passed"
+    },
+    {
+      "key": "jest:57f53a1f2a879d4dc3160173",
+      "title": "entitlements use start/end/revocation; request does not grant access",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Jest assertion result: passed"
+    }
+  ],
+  "vulnerabilities": []
+}

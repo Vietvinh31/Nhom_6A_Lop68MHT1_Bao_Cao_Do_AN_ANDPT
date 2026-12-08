@@ -1,0 +1,29 @@
+{
+  "executedAt": "2026-12-07T15:54:47.685Z",
+  "tests": [
+    {
+      "name": "SQL metacharacters in catalog search are treated as literal input",
+      "passed": true
+    },
+    {
+      "name": "Investigation upload rejects wrong media signature and unauthenticated callers",
+      "passed": true
+    },
+    {
+      "name": "FIXED requires valid newer PASS evidence and remediation",
+      "passed": true
+    },
+    {
+      "name": "Finding can progress to IN_PROGRESS and FIXED with linked retest",
+      "passed": true
+    },
+    {
+      "name": "Unknown severity and oversized report fields are rejected",
+      "passed": true
+    },
+    {
+      "name": "Repeated invalid logins produce a security signal without storing credentials",
+      "passed": true
+    }
+  ]
+}

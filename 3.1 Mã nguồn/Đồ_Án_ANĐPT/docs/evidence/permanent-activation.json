@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "concurrent single use",
+    "persisted null expiry",
+    "future date and start/revoke checks",
+    "no replay",
+    "temporary code preserves permanent access",
+    "catalog active",
+    "media and license allowed",
+    "revocation denies playback/media/license",
+    "disabled code rejected",
+    "invalid duration rejected"
+  ]
+}

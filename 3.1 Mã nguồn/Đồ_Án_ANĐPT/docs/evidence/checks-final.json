@@ -1,0 +1,23 @@
+{
+  "command": "node scripts/checks.mjs --build",
+  "passed": true,
+  "dependencyConsistency": "passed",
+  "typecheck": [
+    "backend",
+    "tests",
+    "user-web",
+    "admin-web"
+  ],
+  "eslint": "passed",
+  "jest": {
+    "passed": 5,
+    "failed": 0
+  },
+  "builds": [
+    "backend",
+    "user-web",
+    "admin-web"
+  ],
+  "environment": "Windows local, bundled Node",
+  "limitation": "Build success does not validate external deployment"
+}

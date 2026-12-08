@@ -1,0 +1,89 @@
+{
+  "executedAt": "2026-12-07T15:54:43.698Z",
+  "tests": [
+    {
+      "name": "Security Center endpoints default deny USER and anonymous",
+      "passed": true
+    },
+    {
+      "name": "Role escalation requires enrolled MFA; cannot change own role",
+      "passed": true
+    },
+    {
+      "name": "Device metadata excludes tokens, secrets and passwords",
+      "passed": true
+    },
+    {
+      "name": "Runtime concurrency policy rejects excess streams",
+      "passed": true
+    },
+    {
+      "name": "Media anti-hotlink rejects cross-site fetch metadata",
+      "passed": true
+    },
+    {
+      "name": "Admin revoking a login session also denies its active playback",
+      "passed": true
+    },
+    {
+      "name": "User cannot revoke a device owned by another account",
+      "passed": true
+    },
+    {
+      "name": "Admin device revoke invalidates matching authentication session",
+      "passed": true
+    },
+    {
+      "name": "Assessment import redacts secrets and prevents exact duplicate reports",
+      "passed": true
+    },
+    {
+      "name": "Assessment rejects foreign scope and future execution time",
+      "passed": true
+    },
+    {
+      "name": "MFA enrollment verifies password and requires valid OTP",
+      "passed": true
+    },
+    {
+      "name": "MFA-enabled USER cannot bypass pending MFA to access media/catalog",
+      "passed": true
+    },
+    {
+      "name": "Enrolled account can be promoted and demoted; sessions revoked",
+      "passed": true
+    },
+    {
+      "name": "Demo fingerprint job embeds code before CENC and measures compression/resize/crop",
+      "passed": true
+    },
+    {
+      "name": "Recipient playback uses variant KID and rejects original asset KID",
+      "passed": true
+    },
+    {
+      "name": "Other recipients cannot access a personalized fingerprint license",
+      "passed": true
+    },
+    {
+      "name": "Tracing upload extracts recipient code and records non-conclusive match",
+      "passed": true
+    },
+    {
+      "name": "Unmarked evidence does not accuse an arbitrary recipient",
+      "passed": true
+    },
+    {
+      "name": "Watermark owner lab records PSNR SSIM and all robustness trials",
+      "passed": true
+    },
+    {
+      "name": "Content Tracing never exposes variant keys or source paths",
+      "passed": true
+    },
+    {
+      "name": "Fingerprint revocation invalidates active variant playback",
+      "passed": true
+    }
+  ]
+}

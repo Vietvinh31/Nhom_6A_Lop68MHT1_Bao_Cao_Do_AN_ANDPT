@@ -1,0 +1,166 @@
+{
+  "executedAt": "2026-12-07T15:53:01.996Z",
+  "database": "PostgreSQL 17.7",
+  "tests": [
+    {
+      "name": "Admin password login permits dashboard; blocked account is still denied",
+      "passed": true
+    },
+    {
+      "name": "Popular catalog paginates actual playback counts",
+      "passed": true
+    },
+    {
+      "name": "Dashboard access segments count distinct users",
+      "passed": true
+    },
+    {
+      "name": "Registration cannot select ADMIN role",
+      "passed": true
+    },
+    {
+      "name": "Unauthenticated playback denied",
+      "passed": true
+    },
+    {
+      "name": "User cannot call Admin API",
+      "passed": true
+    },
+    {
+      "name": "User cannot upload through Admin API",
+      "passed": true
+    },
+    {
+      "name": "Playback denied without entitlement",
+      "passed": true
+    },
+    {
+      "name": "CSRF token required for mutation",
+      "passed": true
+    },
+    {
+      "name": "Untrusted Origin rejected",
+      "passed": true
+    },
+    {
+      "name": "Request created and duplicate prevented",
+      "passed": true
+    },
+    {
+      "name": "Admin approval grants whole-movie entitlement",
+      "passed": true
+    },
+    {
+      "name": "Approved request cannot be reviewed twice",
+      "passed": true
+    },
+    {
+      "name": "Authorized playback session and watermark created",
+      "passed": true
+    },
+    {
+      "name": "Whole-series entitlement covers a second episode with its own KID",
+      "passed": true
+    },
+    {
+      "name": "Inactive playback cannot resume through media, license or heartbeat",
+      "passed": true
+    },
+    {
+      "name": "Manifest denied without media token",
+      "passed": true
+    },
+    {
+      "name": "Manifest contains CENC, no raw key",
+      "passed": true
+    },
+    {
+      "name": "Media token bound to user session (IDOR)",
+      "passed": true
+    },
+    {
+      "name": "Encrypted segment protected and range response supported",
+      "passed": true
+    },
+    {
+      "name": "Expired signed media token denied",
+      "passed": true
+    },
+    {
+      "name": "License denied without ownership of playback session",
+      "passed": true
+    },
+    {
+      "name": "License rejects KID from another movie",
+      "passed": true
+    },
+    {
+      "name": "License rejects mixed authorized and unauthorized KIDs",
+      "passed": true
+    },
+    {
+      "name": "Authorized ClearKey JWK returned without cache",
+      "passed": true
+    },
+    {
+      "name": "History persisted by authorized heartbeat",
+      "passed": true
+    },
+    {
+      "name": "Watermark resolves to the correct account",
+      "passed": true
+    },
+    {
+      "name": "Revocation denies new playback, license, media and refresh",
+      "passed": true
+    },
+    {
+      "name": "Expired entitlement denied",
+      "passed": true
+    },
+    {
+      "name": "One-use activation code is race-safe across two users",
+      "passed": true
+    },
+    {
+      "name": "Same user cannot replay a multi-use activation code",
+      "passed": true
+    },
+    {
+      "name": "Expired activation code denied",
+      "passed": true
+    },
+    {
+      "name": "Recipient-scoped code cannot be used by another account",
+      "passed": true
+    },
+    {
+      "name": "Disabled code denied; no raw code exposed by list endpoint",
+      "passed": true
+    },
+    {
+      "name": "Favorites and notifications persisted",
+      "passed": true
+    },
+    {
+      "name": "Blocked account loses active sessions",
+      "passed": true
+    },
+    {
+      "name": "Unpublished video denied even with entitlement",
+      "passed": true
+    },
+    {
+      "name": "Raw DRM keys excluded from administration metadata",
+      "passed": true
+    },
+    {
+      "name": "Private source files have no public endpoint",
+      "passed": true
+    },
+    {
+      "name": "Logout invalidates the authentication session",
+      "passed": true
+    }
+  ]
+}

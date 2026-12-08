@@ -1,0 +1,51 @@
+{
+  "title": "ComNgon · integration",
+  "tool": "Integration",
+  "scope": "COMNGON_LOCAL",
+  "executedAt": "2026-11-27T14:37:11.143Z",
+  "results": [
+    {
+      "key": "integration:2ba96de51af958441671aead",
+      "title": "SQL metacharacters in catalog search are treated as literal input",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:face211f037c46c5f55b943a",
+      "title": "Investigation upload rejects wrong media signature and unauthenticated callers",
+      "module": "UPLOAD",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:7023fc4f4bc737fc088953b7",
+      "title": "FIXED requires valid newer PASS evidence and remediation",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:f6142178afcab02ae1ae35df",
+      "title": "Finding can progress to IN_PROGRESS and FIXED with linked retest",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:41d762eb4abb5faadcafb60a",
+      "title": "Unknown severity and oversized report fields are rejected",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    },
+    {
+      "key": "integration:7da53921a43ae5c4bb3ba1f8",
+      "title": "Repeated invalid logins produce a security signal without storing credentials",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Kết quả assertion trên API ComNgon local; báo cáo gốc được lưu trong docs/evidence."
+    }
+  ],
+  "vulnerabilities": []
+}

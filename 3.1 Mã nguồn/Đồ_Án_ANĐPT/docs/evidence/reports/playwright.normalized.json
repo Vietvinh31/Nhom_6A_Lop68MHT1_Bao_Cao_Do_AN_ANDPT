@@ -1,0 +1,93 @@
+{
+  "title": "ComNgon · playwright",
+  "tool": "Playwright",
+  "scope": "COMNGON_LOCAL",
+  "executedAt": "2026-11-28T09:02:50.288Z",
+  "results": [
+    {
+      "key": "playwright:31d0bcc9d4b76bdd99d14806",
+      "title": "Vietnamese and English switch across authentication, user and admin interfaces",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:08e0bddb70fa7f9ca2788320",
+      "title": "user signs up, requests access, admin approves, encrypted video plays and revocation blocks it",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:75376afb62984d39d583e97f",
+      "title": "catalog, auth and admin layouts render at desktop and mobile widths",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:3f2c5ec20febfc3b282953d4",
+      "title": "activation UI grants access and rejects a replay",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:7995b0d14dd4e1be669b58b3",
+      "title": "QR image requires confirmation, preserves movie scope and rejects replay",
+      "module": "ACCESS",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:9c5f8b6476981cc06aed1d81",
+      "title": "QR distinguishes Authenticator, rejects foreign links and opens real MFA enrollment",
+      "module": "IAM",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:923001904fb472b0997f3c95",
+      "title": "Camera permission failure is actionable and image scanning remains available",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:953463e99e3aafed0d89b85f",
+      "title": "Fake camera starts once, survives rerenders and stops on close including delayed permission",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:e3c6edc440e0c493b46823cc",
+      "title": "Stored investigation titles are rendered as text, not executable HTML",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:6eacc665a8687da397e28a06",
+      "title": "Security Center navigates five modules, imports real evidence and runs watermark lab",
+      "module": "WEB",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:fab6f2acfcc617c42ccb7543",
+      "title": "Personalized encrypted copy plays in Shaka; investigation upload matches its embedded code",
+      "module": "UPLOAD",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    },
+    {
+      "key": "playwright:4294b87c76a7a2b377992d69",
+      "title": "Admin creates a movie, uploads video, worker encrypts, previews and publishes",
+      "module": "UPLOAD",
+      "status": "PASS",
+      "evidence": "Chromium local · passed"
+    }
+  ],
+  "vulnerabilities": []
+}

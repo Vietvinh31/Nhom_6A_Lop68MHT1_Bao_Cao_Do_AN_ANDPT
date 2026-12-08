@@ -1,0 +1,58 @@
+{
+  "domain": "owner",
+  "method": "DCT_PAIR_V1",
+  "trials": [
+    {
+      "code": "66CB96DE",
+      "ssim": 0.9465054685423985,
+      "valid": true,
+      "attack": "original",
+      "domain": "owner",
+      "psnrDb": 39.34110186166703,
+      "identified": true,
+      "meanMargin": 27.04348754882812,
+      "bitAccuracy": 1
+    },
+    {
+      "code": "66CB96DE",
+      "ssim": 0.7180280291881737,
+      "valid": true,
+      "attack": "jpeg_q50",
+      "domain": "owner",
+      "psnrDb": 28.28842655834456,
+      "identified": true,
+      "meanMargin": 26.08626556396484,
+      "bitAccuracy": 1
+    },
+    {
+      "code": "66CB96DE",
+      "ssim": 0.751708238820458,
+      "valid": true,
+      "attack": "resize_50",
+      "domain": "owner",
+      "psnrDb": 29.06374502242944,
+      "identified": true,
+      "meanMargin": 11.87049674987793,
+      "bitAccuracy": 1
+    },
+    {
+      "code": null,
+      "ssim": 0.5396182021413776,
+      "valid": false,
+      "attack": "crop_10_percent",
+      "domain": null,
+      "psnrDb": 17.52404665501849,
+      "identified": false,
+      "meanMargin": 1.121126413345337,
+      "bitAccuracy": 0.640625
+    }
+  ],
+  "baseline": {
+    "ssim": 0.9465054685423985,
+    "psnrDb": 39.34110186166703
+  },
+  "strength": 32,
+  "limitations": "One synthetic image, public placement, not robust to arbitrary crop/rotation/collusion. CRC is error detection, not authentication.",
+  "sampleCount": 4,
+  "extractionSuccessRate": 0.75
+}
